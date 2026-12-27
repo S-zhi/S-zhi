@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/S-zhi/TranslatedSubs">
-  <img src="https://raw.githubusercontent.com/S-zhi/TranslatedSubs/main/docs/assets/readme-demo-1.png" width="100%" alt="TranslatedSubs workbench dashboard" />
+  <img src="./assets/translatedsubs-banner.png" width="100%" alt="TranslatedSubs — 让每一句话，跨越语言的边界" />
 </a>
 
 # Hi, I'm S_zhi 👋
