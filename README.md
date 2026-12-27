@@ -1,7 +1,7 @@
 <div align="center">
 
-<a href="https://github.com/S-zhi/qin-dreamcore-ride">
-  <img src="https://raw.githubusercontent.com/S-zhi/qin-dreamcore-ride/main/docs/hall-overview.jpg" width="100%" alt="Qin Dreamcore: a procedural Three.js palace scene" />
+<a href="https://github.com/S-zhi/TranslatedSubs">
+  <img src="https://raw.githubusercontent.com/S-zhi/TranslatedSubs/main/docs/assets/readme-demo-1.png" width="100%" alt="TranslatedSubs workbench dashboard" />
 </a>
 
 # Hi, I'm S_zhi 👋
