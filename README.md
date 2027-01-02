@@ -50,7 +50,7 @@ I build tools that make AI coding agents smarter and easier to work with, and I 
       <br/>
       <b>📱 Claude Phone Monitor</b>
       <br/>
-      <sub>Watch Claude Code sessions live on an Android phone over your LAN</sub>
+      <sub>Watch Claude Code live on Android, with optional read-only Codex monitoring</sub>
     </td>
   </tr>
 </table>
@@ -64,9 +64,9 @@ I build tools that make AI coding agents smarter and easier to work with, and I 
 | 🎬 [**TranslatedSubs**](https://github.com/S-zhi/TranslatedSubs) | AI workbench that downloads videos, transcribes speech, translates subtitles and renders bilingual output, with MCP integration. | Python · FastAPI · Whisper · DeepSeek · FFmpeg |
 | 🧠 [**ThirdBrain**](https://github.com/S-zhi/ThirdBrain) | Version-aware RAG that feeds coding agents trustworthy, namespace-scoped context for cold or version-sensitive APIs. | Python · FastAPI · uv · Zvec |
 | 🧩 [**Skills Manager**](https://github.com/S-zhi/skills-manager) | Cross-platform desktop app to search, download, edit and install agent skills into Claude, Cursor, Windsurf and more. | Rust · Tauri |
-| 📱 [**Claude Phone Monitor**](https://github.com/S-zhi/ClaudePhoneMonitor) | Streams Claude Code lifecycle events from macOS to an Android app over the local network, with usage summaries and optional approvals. | TypeScript · Node.js · Kotlin · WebSocket |
+| 📱 [**Claude Phone Monitor**](https://github.com/S-zhi/ClaudePhoneMonitor) | Streams Claude Code lifecycle events from macOS to an Android app over the local network, with usage summaries, optional approvals, and optional read-only Codex session monitoring. | TypeScript · Node.js · Kotlin · WebSocket |
 | 🔵 [**Blue**](https://github.com/S-zhi/Blue) | Real-time voice assistant with a glass "Blue Ring" interface; an agent calls tools through an MCP gateway. | JavaScript · Three.js · Node.js · MCP |
-| 🏮 [**Qin Dreamcore Ride**](https://github.com/S-zhi/qin-dreamcore-ride) | Fully procedural "Chinese dreamcore" 3D scene with cinematic PBR rendering and switchable GPU path tracing. | JavaScript · Three.js · Web Audio |
+| 🏮 [**Qin Dreamcore Ride**](https://github.com/S-zhi/qin-dreamcore-ride) *(Archived)* | Archived procedural "Chinese dreamcore" 3D scene with cinematic PBR rendering and switchable GPU path tracing. | JavaScript · Three.js · Web Audio |
 | 📝 [**SelfTrain**](https://github.com/S-zhi/SelfTrain) | Local, single-user quiz trainer with timed answers and spaced review of agent-generated question banks. | TypeScript · React · SQLite |
 | 🛠️ [**SSkill**](https://github.com/S-zhi/SSkill) | A curated collection of reusable agent skills, installable in one command with `npx skills`. | Python · Agent Skills |
 
